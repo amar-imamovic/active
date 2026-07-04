@@ -1,0 +1,63 @@
+# Nmap 7.99 scan initiated Sat Jul  4 18:14:24 2026 as: /usr/lib/nmap/nmap -sT -sV -sC -O -p- -oN nmap-tcp-scan.txt 10.129.33.173
+Nmap scan report for 10.129.33.173
+Host is up (0.097s latency).
+Not shown: 65510 closed tcp ports (conn-refused)
+PORT      STATE    SERVICE       VERSION
+53/tcp    open     domain        Microsoft DNS 6.1.7601 (1DB15D39) (Windows Server 2008 R2 SP1)
+| dns-nsid: 
+|_  bind.version: Microsoft DNS 6.1.7601 (1DB15D39)
+88/tcp    open     kerberos-sec  Microsoft Windows Kerberos (server time: 2026-07-04 18:16:39Z)
+135/tcp   open     msrpc         Microsoft Windows RPC
+139/tcp   open     netbios-ssn   Microsoft Windows netbios-ssn
+389/tcp   open     ldap          Microsoft Windows Active Directory LDAP (Domain: active.htb, Site: Default-First-Site-Name)
+445/tcp   open     microsoft-ds?
+464/tcp   open     kpasswd5?
+593/tcp   open     ncacn_http    Microsoft Windows RPC over HTTP 1.0
+636/tcp   open     tcpwrapped
+3268/tcp  open     ldap          Microsoft Windows Active Directory LDAP (Domain: active.htb, Site: Default-First-Site-Name)
+3269/tcp  open     tcpwrapped
+5722/tcp  open     msrpc         Microsoft Windows RPC
+8008/tcp  filtered http
+8009/tcp  filtered ajp13
+9389/tcp  open     mc-nmf        .NET Message Framing
+47001/tcp open     http          Microsoft HTTPAPI httpd 2.0 (SSDP/UPnP)
+|_http-server-header: Microsoft-HTTPAPI/2.0
+|_http-title: Not Found
+49152/tcp open     msrpc         Microsoft Windows RPC
+49153/tcp open     msrpc         Microsoft Windows RPC
+49154/tcp open     msrpc         Microsoft Windows RPC
+49155/tcp open     msrpc         Microsoft Windows RPC
+49157/tcp open     ncacn_http    Microsoft Windows RPC over HTTP 1.0
+49158/tcp open     msrpc         Microsoft Windows RPC
+49162/tcp open     msrpc         Microsoft Windows RPC
+49166/tcp open     msrpc         Microsoft Windows RPC
+49169/tcp open     msrpc         Microsoft Windows RPC
+No exact OS matches for host (If you know what OS is running on it, see https://nmap.org/submit/ ).
+TCP/IP fingerprint:
+OS:SCAN(V=7.99%E=4%D=7/4%OT=53%CT=1%CU=38521%PV=Y%DS=2%DC=I%G=Y%TM=6A494E5C
+OS:%P=x86_64-pc-linux-gnu)SEQ(SP=103%GCD=1%ISR=10E%TI=I%CI=I%II=I%SS=S%TS=7
+OS:)SEQ(SP=105%GCD=1%ISR=107%TI=I%CI=RI%II=I%SS=S%TS=7)SEQ(SP=105%GCD=1%ISR
+OS:=10D%TI=I%CI=I%II=I%SS=S%TS=7)SEQ(SP=107%GCD=1%ISR=108%TI=I%CI=I%II=I%SS
+OS:=S%TS=7)SEQ(SP=108%GCD=1%ISR=10A%TI=I%CI=RI%TS=7)OPS(O1=M542NW8ST11%O2=M
+OS:542NW8ST11%O3=M542NW8NNT11%O4=M542NW8ST11%O5=M542NW8ST11%O6=M542ST11)WIN
+OS:(W1=2000%W2=2000%W3=2000%W4=2000%W5=2000%W6=2000)ECN(R=Y%DF=Y%T=80%W=200
+OS:0%O=M542NW8NNS%CC=N%Q=)T1(R=Y%DF=Y%T=80%S=O%A=S+%F=AS%RD=0%Q=)T2(R=N)T3(
+OS:R=N)T4(R=Y%DF=Y%T=80%W=0%S=A%A=O%F=R%O=%RD=0%Q=)T5(R=Y%DF=Y%T=80%W=0%S=Z
+OS:%A=S+%F=AR%O=%RD=0%Q=)T6(R=Y%DF=Y%T=80%W=0%S=A%A=O%F=R%O=%RD=0%Q=)T7(R=N
+OS:)U1(R=Y%DF=N%T=80%IPL=164%UN=0%RIPL=G%RID=G%RIPCK=G%RUCK=G%RUD=G)IE(R=Y%
+OS:DFI=N%T=80%CD=Z)
+
+Network Distance: 2 hops
+Service Info: Host: DC; OS: Windows; CPE: cpe:/o:microsoft:windows_server_2008:r2:sp1, cpe:/o:microsoft:windows
+
+Host script results:
+| smb2-security-mode: 
+|   2.1: 
+|_    Message signing enabled and required
+|_clock-skew: -4s
+| smb2-time: 
+|   date: 2026-07-04T18:17:50
+|_  start_date: 2026-07-04T18:11:02
+
+OS and Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Sat Jul  4 18:18:04 2026 -- 1 IP address (1 host up) scanned in 219.70 seconds
